@@ -1,0 +1,16 @@
+{
+  "apartment living room": 1.0,
+  "kitchen": 1.0,
+  "bedroom": 1.0,
+  "hallway": 1.0,
+  "stairwell": 1.0,
+  "car interior": 1.0,
+  "restaurant": 1.0,
+  "coffee shop": 1.0,
+  "office": 1.0,
+  "city street": 1.0,
+  "suburban street": 1.0,
+  "park": 1.0,
+  "indoor scene": 0.5,
+  "outdoor scene": 0.5
+}

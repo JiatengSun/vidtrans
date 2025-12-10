@@ -1,0 +1,14 @@
+# videos
+*.mp4
+*.mkv
+
+# model weights
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.bin
+
+# outputs
+out/
